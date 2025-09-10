@@ -189,7 +189,7 @@ if(workCount=2){
 // get time in seconds
 const getTimerInseconds=(timerString)=>{
     const[minutes,seconds]=timerString.split(":");
-    return parseInt( minutes*60)+(seconds);
+    return parseInt(minutes*60)+parseInt(seconds);
 }
 // function  to darkmode
 const darkmode=document.getElementById("darkmode")
@@ -237,14 +237,14 @@ btnResume.addEventListener('click',()=>{
         timerID=startTimer(Work_Time)
         updateTitle("Work Time","Time to focuss")
     }
-    function resume(){
-if(paused){
-      let currentTime=getTimerInseconds(timer.textContent);
-      timerID=startTimer(currentTime);          
-       paused=false;
+//     function resume(){
+// // if(paused){
+// //       let currentTime=getTimerInseconds(timer.textContent);
+// //       timerID=startTimer(currentTime);          
+// //        paused=false;
            
-      (!oneRoundedCompleted)?updateTitle("It is work time"):updateTitle("it  is break timer")
-    }}
+// //       (!oneRoundedCompleted)?updateTitle("It is work time"):updateTitle("it  is break timer")
+// //     }}
 
     function stoptimer(){
         stopTimer();
